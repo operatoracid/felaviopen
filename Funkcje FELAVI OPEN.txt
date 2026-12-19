@@ -1,0 +1,39 @@
+Funkcje:
+
+Tryb całej osi czasu / pociętego montażu („Cały Timeline”): transkrypcja i generowanie animowanych napisów jednocześnie dla WSZYSTKICH pociętych klipów na całej osi czasu naraz (Auto A1/V1, klipy V1, wszystkie ścieżki audio lub pojedynczy klip pod głowicą odtwarzania).
+
+Wieloklipowy dekoder audio PyAV z pamięcią podręczną (cache): każdy plik źródłowy jest dekodowany tylko raz, nawet przy dziesiątkach cięć (jump-cutów!), co zapewnia szybką transkrypcję całej osi czasu przez Whisper.
+
+Wizualna galeria presetów: 24 dopracowane style w 4 kategoriach, w tym dedykowane presety Karaoke Box ze skaczącymi kolorowymi prostokątami podświetlenia.
+
+Baner podglądu stylu na żywo (Live Visual Style Preview): renderuje Twoją aktualną linijkę tekstu z edytora w czasie rzeczywistym podczas zmiany presetów, czcionek, kolorów, układów lub suwaków.
+
+Kontrola czytelności i czasu wyświetlania napisów: czas przytrzymania / Hold Time (wydłużenie przerw od +0,00 s do +2,00 s), minimalny czas trwania (0,20 s – 2,50 s) oraz automatyczne przegrupowywanie na żywo według limitu słów (Max Words).
+
+Transkrypcja AI w 100% offline z dokładnością co do słowa: oparta na faster-whisper + PyAV (bez potrzeby ffmpeg.exe).
+
+Prawdziwa typografia kinetyczna ze zróżnicowanym rozmiarem czcionki w natywnym Fusion Text+ (HERO / normalny / mały).
+
+Pełna kontrola odstępów: suwaki interlinii (Line Spacing: 55%–180%) oraz odstępów między słowami (Word Spacing: 0%–200%).
+
+7 trybów układu słów: automatyczne zawijanie (Auto Wrap), obok siebie w jednej linii (Side-by-Side), pionowo jeden pod drugim (Stacked), losowe rozrzucenie słów (Random Words Scatter), losowy przeskok fraz (Random Phrase Jump), kaskada schodkowa (Staircase Cascade) oraz gigantyczna linia Hero (Hero Giant Line).
+
+Silnik układu z bezpiecznymi marginesami kadru (Safe-Frame): 16:9 (poziomy), 9:16 (Reels/TikTok), 9:16 Pillarbox oraz 4:5.
+
+Modne czcionki dla twórców + wybór grubości kroju (Weight): Regular, SemiBold, Bold, ExtraBold, Black.
+
+Nośnik RGBA PNG-in-MOV bez błędów „Media Offline” + natywne MediaOut przez ImportFusionComp().
+
+13 płynnych animacji: Pop-In, Slide Up, Karaoke, Karaoke Box, Typewriter, Slam i inne.
+
+Tekst za obiektem (warstwa V3): warstwa Studio Magic Mask LUB w pełni automatyczne wycinanie AI — zarówno dla pojedynczych klipów, jak i pociętych osi czasu z wieloma klipami (obsługuje zarówno MediaPipe Tasks API 0.10.30+/1.x, jak i starsze mp.solutions).
+
+INSTALACJA:
+
+Skopiuj WYŁĄCZNIE ten plik do folderu skryptów narzędziowych (Utility Scripts) w DaVinci Resolve:
+
+Windows: %APPDATA%/Blackmagic Design/DaVinci Resolve/Support/Fusion/Scripts/Utility/
+
+macOS: ~/Library/Application Support/Blackmagic Design/DaVinci Resolve/Fusion/Scripts/Utility/
+
+Linux: ~/.local/share/DaVinciResolve/Fusion/Scripts/Utility/
